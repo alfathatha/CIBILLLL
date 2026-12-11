@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Untuk Nabila",
+    "recipientFull": "Nabila Syahzani Putri",
+    "recipientShort": "Cibil",
+    "nickname": "Cibil",
+    "loveKutipan": "Cibil",
+    "birthYear": 2005,
+    "birthDate": "11 Desember 2005",
+    "birthDateISO": "2005-12-11",
+    "birthdayISO": "2026-12-11",
+    "birthdayTime": "00:00",
+    "creatorName": "Atha",
+    "creatorInitials": "A",
+    "secretCode": { "day": 11, "month": 12, "year": 2025 },
+    "secretMessage": "Aku simpan kasih sayang ini untuk kamu, Cibil: kamu layak dirayakan, diingat, dan diberi hari yang indah.",
+    "easterEggNameClicks": 5,
+    "easterEggWords": ["sayang"],
+    "hintAfterError": [
+      "Hmm, masih belum tepat. Coba ingat lagi tanggal yang bikin kita mulai.",
+      "Dekati sekali lagi. Aku nggak sedang main, aku cuma ingin kamu bersabar.",
+      "Ini petunjuk terakhir: tahun itu bukan tahun kelulusan, dan bukan tahun kita kenalan. Itu tahun kita mulai."
+    ],
+    "surrenderButton": "Aku menyerah, bukain dong",
+    "letter": {
+      "title": "Untukmu, Cibil",
+      "signature": "Atha",
+      "text": "Cibil, sayangku. Hari ini aku ingin mengucapkan selamat ulang tahun karena kamu pantas dirayakan, bukan karena ada yang perlu dicapai, tapi karena kamu ada. Kehadiranmu membuat banyak hal terasa lebih hangat, lebih ringan, dan lebih berarti.\n\nAku tidak perlu menunggu momen besar untuk menunjukkan kasih sayang. Hal-hal kecil sudah cukup: perhatian yang datang diam-diam, senyum yang tidak sengaja ketahuan, waktu yang saling dibuat, dan keinginan sederhana agar kamu merasa pulang di dalam hal-hal kita. Kamu tidak harus menjadi sempurna untuk dikasihi; kamu hanya perlu jadi kamu.\n\nPink & putih, mawar, dan kasih sayang bisa jadi pengingat hari ini: lembut, jujur, dan tulus. Semoga warna itu ikut menemani pilihan yang membuatmu nyaman, dan semoga hal baik datang tanpa harus kamu cari sendirian.\n\nSelamat ulang tahun ke-21, Cibil. Semoga tahun ini penuh keberanian, tawa, dan perasaan bahwa kamu punya tempat yang aman. Aku mendoakan hal terbaik untukmu, dan terima kasih karena kamu membiarkan aku menjadi bagian dari kisahmu.",
+      "wordCount": 156,
+      "voiceNote": {
+        "src": "/media/voice-note.wav.txt",
+        "title": "Pesan suara dari kamu",
+        "durationLabel": "12 detik",
+        "maxSeconds": 90
+      }
+    },
+    "openings": [
+      "Selamat ulang tahun, Nabila Syahzani Putri.",
+      "Tahun ke-21 untukmu. Aku sudah menyiapkan banyak hal kecil, supaya hari ini terasa lebih dari biasa.",
+      "Buka kejutannya dengan pelan. Semua yang ada di sini untukmu."
+    ],
+    "gifts": {
+      "gift1": {
+        "title": "Kado kasih sayang",
+        "message": "Cibil, kasih sayangku sederhana tapi tulus. Kamu bukan tambahan di hari ini; kamu pilihan yang membuat semua momen terasa lebih berarti. Aku sayang kamu dengan pelan, jujur, dan tanpa perlu kata-kata besar untuk terasa.",
+        "image": "/media/photo-01.webp",
+        "alt": "Foto untuk kado pertama"
+      },
+      "gift2": {
+        "title": "Pesannya manis",
+        "message": "Selamat ulang tahun ke-21, Cibil. Semoga hari ini terasa lembut, indah, dan penuh kasih sayang.",
+        "image": "",
+        "alt": ""
+      },
+      "gift3": {
+        "title": "Kejutan kecil",
+        "message": "Beberapa hal tidak perlu berisik untuk terasa berarti.",
+        "image": "",
+        "alt": "",
+        "reveal": "Kamu layak dirayakan, dikenal, dan diingat hal-hal kecil yang membuatmu tersenyum."
+      }
+    },
+    "timeline": [
+      {
+        "date": "Momen pertama",
+        "title": "Kenal pertama",
+        "text": "Hal paling penting bukan kapan kita bertemu, tapi bahwa ada kamu di sana.",
+        "image": "/media/photo-01.webp",
+        "alt": "Foto kenal pertama"
+      },
+      {
+        "date": "Satu waktu",
+        "title": "Senyum yang ketahuan",
+        "text": "Momen sederhana yang cukup untuk diceritakan dengan senyum karena memori kita.",
+        "image": "/media/photo-02.webp",
+        "alt": "Foto senyum yang ketahuan"
+      },
+      {
+        "date": "Momen konyol",
+        "title": "Hal paling konyol",
+        "text": "Ada satu hal konyol yang masih ingin kuingat karena kamu sampai tertawa.",
+        "image": "/media/photo-03.webp",
+        "alt": "Foto hal paling konyol"
+      },
+      {
+        "date": "11 Desember 2026",
+        "title": "Hari ini",
+        "text": "Selamat ulang tahun ke-21, Cibil. Terima kasih sudah menjadi bagian yang hangat.",
+        "image": "/media/photo-04.webp",
+        "alt": "Foto hari ini"
+      }
+    ],
+    "reasons": [
+      "Kamu hadir di hari-hal biasa dengan kehangatan.",
+      "Kamu punya cara lembut membuat hal sulit terasa lebih ringan.",
+      "Senyum kamu tidak pernah kelihatan paksa.",
+      "Kamu percaya seseorang tanpa menuntut hal kecil balik.",
+      "Kamu tetap kamu di hari kamu dan hari yang tidak.",
+      "Kamu bisa diam tanpa perasaan kosong.",
+      "Kamu membuat kata kasih sayang terasa tulus.",
+      "Kamu bisa memilih pink & putih tanpa perlu menjelaskan kenapa.",
+      "Kamu punya perhatian yang tidak berisik.",
+      "Kamu menjaga kelembutan tanpa melemahkan kekuatan.",
+      "Kamu membuat orang di sekitarmu merasa tidak sendirian.",
+      "Masih banyak lagi yang belum muat di sini."
+    ],
+    "quiz": {
+      "title": "Seberapa kenal kita",
+      "intro": "Coba jawab sebisanya. Jawaban salah tidak menghapus apa pun; hanya membuat kita tertawa.",
+      "questions": [
+        {
+          "prompt": "Makanan kesukaan Atha?",
+          "options": [
+            { "text": "Mie ayam", "response": "Benar! Mie ayam sudah kusimpan dalam daftar.", "correct": true },
+            { "text": "Sate kambing", "response": "Sah, tapi hari ini menangnya mie ayam.", "correct": false },
+            { "text": "Pizza", "response": "Boleh dong, tapi jawabannya yang lebih cocok adalah mie ayam.", "correct": false },
+            { "text": "Sushi", "response": "Mungkin sesekali, tapi hati kita memilih mie ayam.", "correct": false }
+          ]
+        },
+        {
+          "prompt": "Rasa kesukaan Atha?",
+          "options": [
+            { "text": "Keju", "response": "Benar! Rasa keju itu jawabannya.", "correct": true },
+            { "text": "Coklat", "response": "Coklat juga enak, tapi yang paling kusuka justru keju.", "correct": false },
+            { "text": "Vanila", "response": "Vanila lembut, tapi hati memilih keju.", "correct": false },
+            { "text": "Stroberi", "response": "Stroberi manis, tapi jawabannya keju.", "correct": false }
+          ]
+        },
+        {
+          "prompt": "Love language Atha?",
+          "options": [
+            { "text": "Physical touch", "response": "Benar! Physical touch masuk jawaban utamanya.", "correct": true },
+            { "text": "Words of affirmation", "response": "Words of affirmation juga indah, tapi ini bukan pilihannya.", "correct": false },
+            { "text": "Quality time", "response": "Quality time penting, tapi bukan love language utama.", "correct": false },
+            { "text": "Receiving gifts", "response": "Receiving gifts boleh, tapi jawabannya Physical touch.", "correct": false }
+          ]
+        },
+        {
+          "prompt": "Kapan Atha ulang tahun?",
+          "options": [
+            { "text": "10 Mei 2006", "response": "Benar! 10 Mei 2006.", "correct": true },
+            { "text": "11 Desember 2005", "response": "Itu tanggal jadian kita, bukan ulang tahun Atha.", "correct": false },
+            { "text": "11 Mei 2006", "response": "Hampir, tapi tanggalnya 10 Mei.", "correct": false },
+            { "text": "10 Mei 2005", "response": "Tahunnya berbeda; jawabannya 10 Mei 2006.", "correct": false }
+          ]
+        },
+        {
+          "prompt": "Chat pertama Atha ke Cibil?",
+          "options": [
+            { "text": "Hallo Kaka", "response": "Benar! Chat pertama itu diawali dengan Hallo Kaka.", "correct": true },
+            { "text": "P", "response": "Mungkin nanti, tapi chat pertamanya itu Hallo Kaka.", "correct": false },
+            { "text": "Hai", "response": "Hai juga ramah, tapi jawabannya Hallo Kaka.", "correct": false },
+            { "text": "Halo Cibil", "response": "Aku suka nama ini, tapi bukan chat pertama yang dijawab.", "correct": false }
+          ]
+        }
+      ],
+      "result": "Kita masih punya banyak waktu untuk saling kenal lebih jauh.",
+      "ending": "Apa pun jawabannya, kehadiranmu sudah menulis cerita ini."
+    },
+    "closing": {
+      "candleMessage": "Tiup lilinnya. Katakan satu doa pelan, lalu biarkan api berkurang.",
+      "permissionMessage": "Boleh pinjam napasmu sebentar? Aku hanya butuh satu detik untuk menyalakan lilin.",
+      "permissionDenied": "Tidak masalah. Cukup tahan layar dua detik seperti bernapas.",
+      "blowingLabel": "Tiup!",
+      "blowingHint": "Mengambil udara…",
+      "blowingDone": "Semua sudah siap. Sekarang tiup dengan tenang.",
+      "celebrationTitle": "Selamat ulang tahun, Cibil",
+      "celebrationText": "Hari ini bukan hanya tentang bilangan, tapi tentang semua hal yang membuat dunia lebih hangat karena kamu ada di dalamnya.",
+      "finalLetterTitle": "Untuk Cibil",
+      "finalLetterText": "Semoga tahun ini penuh hal yang membuatmu bangga. Aku akan selalu ada di sampingmu, bukan hanya di hari yang diperingati, tapi juga di hari-hari yang tidak terduga.",
+      "thankYou": "Terima kasih sudah membuka sampai sini.",
+      "signature": "Atha",
+      "signatureSub": "Dengan cinta, untukmu",
+      "saveCard": "Simpan kartu",
+      "shareCard": "Bagikan",
+      "bukaLagi": "Buka lagi",
+      "bukaLagiDescription": "Semua bagian bisa dijelajah bebas.",
+      "backToTop": "Ke atas",
+      "copyText": "Salin teks ucapan",
+      "copied": "Teks disalin",
+      "restart": "Mulai dari awal",
+      "messagePlaceholder": "Tulis pesan untuk Cibil…",
+      "sendPrompt": "Kirim balasan melalui chat"
+    },
+    "favorites": {
+      "title": "Favoritku",
+      "empty": "Belum ada kartu favorit. Geser ke kanan untuk menyimpan.",
+      "summary": "Ringkasan favoritmu",
+      "download": "Unduh ringkasan"
+    },
+    "easterSecret": {
+      "title": "Pesan rahasia",
+      "text": "Aku simpan kasih sayang ini untuk kamu, Cibil: kamu layak dirayakan, diingat, dan diberi hari yang indah.",
+      "hint": "Coba ketuk nama lima kali, atau ketik kata \"sayang\""
+    },
+    "timelineNavigation": "Garis waktu kenangan",
+    "continueLabel": "Lanjut",
+    "skipLabel": "Lewati",
+    "loading": "Menyiapkan kejutan…",
+    "footer": "Dibuat dengan penuh, tanpa iklan, tanpa pelacak."
+  }
+}

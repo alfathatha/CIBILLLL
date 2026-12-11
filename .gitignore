@@ -1,0 +1,14 @@
+node_modules/
+dist/
+qa/
+.DS_Store
+*.local
+.vite/
+.env
+.env.*
+!.env.example
+
+# GitHub Pages
+docs/CNAME
+docs/.nojekyll
+tmp/

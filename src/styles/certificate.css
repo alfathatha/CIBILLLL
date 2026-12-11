@@ -1,0 +1,118 @@
+.certificate {
+  border-radius: 26px;
+  border: 1px dashed rgba(217, 164, 65, 0.45);
+  background: linear-gradient(135deg, rgba(255, 253, 247, 0.96), rgba(253, 236, 214, 0.86));
+  padding: 1.4rem;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 14px 34px rgba(92, 55, 60, 0.09);
+}
+.certificate-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  margin-bottom: 1.1rem;
+}
+.certificate-eyebrow {
+  display: block;
+  color: #d9a441;
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  margin-bottom: 0.3rem;
+}
+.certificate h3 {
+  margin: 0;
+  font-family: var(--font-display);
+  color: #3b2a2a;
+  font-size: 1.6rem;
+}
+.certificate p {
+  margin: 0.35rem 0 0;
+  color: #8a6f6a;
+  font-size: 0.9rem;
+}
+.certificate-stamp {
+  width: 52px;
+  height: 52px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  border: 2px solid #d9a441;
+  color: #d9a441;
+  font-size: 1.4rem;
+  transform: rotate(12deg);
+  flex-shrink: 0;
+}
+.coupon-grid {
+  display: grid;
+  gap: 0.75rem;
+}
+.coupon {
+  position: relative;
+  min-height: 92px;
+  border-radius: 16px;
+  background: #fffaf2;
+  border: 1px solid rgba(232, 120, 138, 0.18);
+  overflow: hidden;
+}
+.coupon-inner {
+  padding: 1rem 1.1rem;
+}
+.coupon-inner h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  color: #8f4d5b;
+  font-size: 1.06rem;
+}
+.coupon-inner p {
+  margin: 0.35rem 0 0;
+  color: #6f5553;
+  line-height: 1.5;
+  font-size: 0.9rem;
+}
+.coupon-cover {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background:
+    repeating-linear-gradient(
+      45deg,
+      rgba(247, 183, 154, 0.18) 0,
+      rgba(247, 183, 154, 0.18) 12px,
+      rgba(232, 120, 138, 0.09) 12px,
+      rgba(232, 120, 138, 0.09) 24px
+    ),
+    linear-gradient(135deg, #f7c9b9, #e8a1b0);
+  color: #6d3842;
+  font-weight: 800;
+  font-size: 0.92rem;
+  letter-spacing: 0.02em;
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.coupon-cover.revealed {
+  opacity: 0;
+  transform: scale(1.08);
+  pointer-events: none;
+}
+.coupon-cover.held { transform: scale(0.98); }
+.coupon-hint {
+  margin: 0.9rem 0 0 !important;
+  font-size: 0.76rem;
+  text-align: center;
+}
+.coupon-done {
+  margin: 0.7rem 0 0 !important;
+  text-align: center;
+  color: #6b9578;
+  font-weight: 700;
+}

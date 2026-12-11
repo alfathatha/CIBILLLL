@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1400" viewBox="0 0 1080 1400">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FBE9E1"/>
+        <stop offset="1" stop-color="#E8A0AC"/>
+      </linearGradient>
+      <filter id="soft"><feGaussianBlur stdDeviation="18"/></filter>
+    </defs>
+    <rect width="1080" height="1400" fill="url(#bg)"/>
+    
+    <circle cx="180" cy="220" r="150" fill="#F4C7CE" opacity="0.55"/>
+    <circle cx="900" cy="980" r="220" fill="#E8A0AC" opacity="0.45"/>
+    <ellipse cx="700" cy="260" rx="260" ry="120" fill="#C97B8B" opacity="0.22" transform="rotate(-18 700 260)"/>
+    <path d="M0 1260 C 270 1020, 594 1440, 1080 1220 L 1080 1400 L 0 1400 Z" fill="#F4C7CE" opacity="0.5"/>
+    <path d="M 777.6 812 c 40 -140, 180 -200, 260 -120 c 70 70, 10 180, -80 220 c -120 45, -200 -20, -180 -100 z" fill="#E8A0AC" opacity="0.55"/>
+  
+    <g transform="translate(90 120)" opacity="0.9">
+      <circle cx="60" cy="60" r="46" fill="#C97B8B" opacity="0.9"/>
+      <circle cx="130" cy="55" r="30" fill="#F4C7CE" opacity="0.95"/>
+      <path d="M 60 106 L 76 150 L 60 194 L 44 150 Z" fill="#C97B8B" opacity="0.9"/>
+      <path d="M 200 92 c 18 -46, 58 -66, 100 -58 c -8, 40, -40, 64, -100 58 z" fill="#F4C7CE" opacity="0.9"/>
+    </g>
+    <text x="540" y="1092" text-anchor="middle" font-family="Georgia, serif" font-size="126" fill="#C97B8B" opacity="0.95" letter-spacing="2">Penutup</text>
+    <text x="540" y="1176" text-anchor="middle" font-family="Georgia, serif" font-size="49.00000000000001" fill="#C97B8B" opacity="0.75" letter-spacing="6">placeholder · ganti dengan fotonya</text>
+  </svg>
